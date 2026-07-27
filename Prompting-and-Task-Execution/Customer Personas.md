@@ -75,5 +75,7 @@ Include an additional section explaining why each persona is likely to purchase 
 
 Prompt Claude to generate a CSV file with the following columns:
 ```
+Generate a downloadable CSV file with the following columns for the three customer personas:
+
 Full Name,Age,Occupation,Income Level,Location,Lifestyle,Daily Routine,Coffee Consumption Habits,Pain Points,Buying Motivations,Preferred Marketing Channels,Preferred Social Media Platforms,Objections before purchasing,Messaging that would convince them to buy Aurora Blend
 ```
